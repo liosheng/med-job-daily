@@ -39456,84 +39456,6 @@
   "value_score": 38
  },
  {
-  "id": "ext:41e613387575",
-  "company": "凌科药业(杭州)有限公司",
-  "title": "临床研究助理CTA",
-  "city": "杭州",
-  "cities_all": [
-   "杭州"
-  ],
-  "group_count": 1,
-  "salary_text": "8-12K",
-  "salary_min": 8000,
-  "salary_max": 12000,
-  "salary_note": "",
-  "group": "临床研究",
-  "track": "临床研究",
-  "segment": "药企与生物",
-  "edu": "本科",
-  "exp": "1-3年",
-  "work_type": "全职",
-  "is_intern": false,
-  "is_campus": false,
-  "is_big": false,
-  "big_tier": "",
-  "company_size": "",
-  "emp": 0,
-  "reason": "CRA/CRC 方向，跑医院、盯数据、对流程，主要看沟通和细致度",
-  "url": "https://www.liepin.com/job/1954897593.shtml",
-  "link_kind": "招聘平台",
-  "source": "猎聘",
-  "site": "猎聘",
-  "channel": "招聘平台",
-  "site_host": "www.liepin.com",
-  "verified_at": "2026-11-09",
-  "posted_at": "2023-11-09",
-  "duties": [
-   "熟悉临床试验项目，总结临床试验实施的经验，优化项目流程、规范等；",
-   "负责临床试验付款、文件管理、物资采购、以及内外部会议的规划和管理；",
-   "根据文档管理计划和SOP进行项目文件管理及定期检查工作，包含原始文件及电子文件，确保文件的完整性和回收的及时性；",
-   "负责TMF整体管理，按照SOP及相关流程，跟进各项目进度，及时了解CTA文件管理情况，定期检查。并制定在研项目文件维护及关闭项目文件存档标准；",
-   "负责临床试验费用申请的支持工作，并跟踪费用的支付情况，及时反馈给团队相关成员。"
-  ],
-  "requirements": [
-   "任职要求：",
-   "拥有2年及以上临床研究相关工作经验，既往有过大外企或CRO的CTA工作经验的优先考虑；",
-   "临床医学、临床药学等相关专业，具备eTMF管理经验或有项目费用管理经验；",
-   "熟悉临床试验GCP相关法规；",
-   "熟练使用office办公软件，优秀的英文能力；",
-   "具有良好的时间管理能力，沟通协调能力，有较强的主观能动性和沟通协调能力，以结果为导向；"
-  ],
-  "benefits": [],
-  "warnings": [],
-  "comment": "",
-  "dev_path": "",
-  "dev_ceiling": "",
-  "backfill": true,
-  "cohort": "none",
-  "exp_tier": "near",
-  "board": "医疗",
-  "date": "2026-12-10",
-  "style": "后台文档",
-  "boutique": false,
-  "fit": "高",
-  "fit_note": "临床实习熟悉病历与诊疗流程，CRA/CRC 主要看沟通和细致度",
-  "first_seen": "",
-  "age_days": 1127,
-  "salary_display": "8-12K",
-  "assist": false,
-  "health": false,
-  "small": false,
-  "need_lic": false,
-  "lic_name": "",
-  "gate": "能进",
-  "ret_score": 5.0,
-  "cert_score": 4.0,
-  "quad": "hl",
-  "quad_label": "搏一把",
-  "value_score": 38
- },
- {
   "id": "ext:a6e7f53529f4",
   "company": "海博特医药",
   "title": "临床协调员CRC（上海）",
@@ -53880,7 +53802,6 @@
   "backfill": true,
   "cohort": "none",
   "exp_tier": "near",
-  "merged_from": "猎聘",
   "board": "医疗",
   "date": "2026-12-10",
   "style": "院内固定",
@@ -69225,7 +69146,7 @@
   "peer_sal": {
    "lo": "10K",
    "hi": "15K",
-   "n": 95,
+   "n": 94,
    "scope": "杭州"
   },
   "ret_score": 7.0,
@@ -70333,7 +70254,7 @@
   "peer_sal": {
    "lo": "10K",
    "hi": "15K",
-   "n": 95,
+   "n": 94,
    "scope": "杭州"
   },
   "ret_score": 7.0,
@@ -73250,7 +73171,7 @@
   "peer_sal": {
    "lo": "10K",
    "hi": "15K",
-   "n": 95,
+   "n": 94,
    "scope": "杭州"
   },
   "ret_score": 7.0,
@@ -73335,7 +73256,7 @@
   "peer_sal": {
    "lo": "10K",
    "hi": "15K",
-   "n": 95,
+   "n": 94,
    "scope": "杭州"
   },
   "ret_score": 7.0,
@@ -73423,7 +73344,7 @@
   "peer_sal": {
    "lo": "10K",
    "hi": "15K",
-   "n": 95,
+   "n": 94,
    "scope": "杭州"
   },
   "ret_score": 7.0,
@@ -73515,7 +73436,7 @@
   "peer_sal": {
    "lo": "10K",
    "hi": "15K",
-   "n": 95,
+   "n": 94,
    "scope": "杭州"
   },
   "ret_score": 7.0,
@@ -73611,7 +73532,7 @@
   "peer_sal": {
    "lo": "10K",
    "hi": "15K",
-   "n": 95,
+   "n": 94,
    "scope": "杭州"
   },
   "ret_score": 7.0,
@@ -73691,7 +73612,7 @@
   "peer_sal": {
    "lo": "10K",
    "hi": "15K",
-   "n": 95,
+   "n": 94,
    "scope": "杭州"
   },
   "ret_score": 7.0,
@@ -75205,7 +75126,7 @@
   "peer_sal": {
    "lo": "10K",
    "hi": "15K",
-   "n": 95,
+   "n": 94,
    "scope": "杭州"
   },
   "ret_score": 7.0,
@@ -75289,7 +75210,7 @@
   "peer_sal": {
    "lo": "10K",
    "hi": "15K",
-   "n": 95,
+   "n": 94,
    "scope": "杭州"
   },
   "ret_score": 7.0,
@@ -75372,7 +75293,7 @@
   "peer_sal": {
    "lo": "10K",
    "hi": "15K",
-   "n": 95,
+   "n": 94,
    "scope": "杭州"
   },
   "ret_score": 7.0,
@@ -75447,7 +75368,7 @@
   "peer_sal": {
    "lo": "10K",
    "hi": "15K",
-   "n": 95,
+   "n": 94,
    "scope": "杭州"
   },
   "ret_score": 7.0,
@@ -75529,7 +75450,7 @@
   "peer_sal": {
    "lo": "10K",
    "hi": "15K",
-   "n": 95,
+   "n": 94,
    "scope": "杭州"
   },
   "ret_score": 7.0,
@@ -77830,7 +77751,7 @@
   "peer_sal": {
    "lo": "10K",
    "hi": "15K",
-   "n": 95,
+   "n": 94,
    "scope": "杭州"
   },
   "ret_score": 7.0,
@@ -78001,7 +77922,7 @@
   "peer_sal": {
    "lo": "10K",
    "hi": "15K",
-   "n": 95,
+   "n": 94,
    "scope": "杭州"
   },
   "ret_score": 7.0,
@@ -79413,7 +79334,7 @@
   "peer_sal": {
    "lo": "10K",
    "hi": "15K",
-   "n": 95,
+   "n": 94,
    "scope": "杭州"
   },
   "ret_score": 7.0,
@@ -79497,7 +79418,7 @@
   "peer_sal": {
    "lo": "10K",
    "hi": "15K",
-   "n": 95,
+   "n": 94,
    "scope": "杭州"
   },
   "ret_score": 7.0,
@@ -79578,7 +79499,7 @@
   "peer_sal": {
    "lo": "10K",
    "hi": "15K",
-   "n": 95,
+   "n": 94,
    "scope": "杭州"
   },
   "ret_score": 7.0,
@@ -79650,7 +79571,7 @@
   "peer_sal": {
    "lo": "10K",
    "hi": "15K",
-   "n": 95,
+   "n": 94,
    "scope": "杭州"
   },
   "ret_score": 7.0,
@@ -85509,7 +85430,7 @@
   "peer_sal": {
    "lo": "10K",
    "hi": "15K",
-   "n": 95,
+   "n": 94,
    "scope": "杭州"
   },
   "ret_score": 7.0,
@@ -85924,7 +85845,7 @@
   "peer_sal": {
    "lo": "10K",
    "hi": "15K",
-   "n": 95,
+   "n": 94,
    "scope": "杭州"
   },
   "ret_score": 7.0,
