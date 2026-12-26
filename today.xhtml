@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>沪浙 · 临床医学非临床就业日报</title>
+<style>
+body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;background:#f7f6f2;color:#2d2a26;text-align:center;padding:52px 20px;line-height:1.9}
+#m{font-size:16px}
+.alt{margin-top:20px;font-size:13px;color:#8f887e}
+.alt a{color:#4a7c59;margin:0 4px}
+</style>
+</head>
+<body>
+<p id="m">正在打开今天（<span id="d"></span>）的岗位清单…</p>
+<div class="alt" id="alt" style="display:none">
+  <p>一直停在这里的话，可能是网络卡住了，刷新一下；或走备用入口：</p>
+  <a href="https://cdn.jsdelivr.net/gh/liosheng/med-job-daily@main/index.xhtml">jsDelivr 主入口</a> ·
+  <a href="https://liosheng.github.io/med-job-daily/">GitHub 页面</a>
+</div>
+<script>
+//<![CDATA[
+(function(){
+  function p(n){return String(n).padStart(2,"0");}
+  function ymd(d){return ""+d.getFullYear()+p(d.getMonth()+1)+p(d.getDate());}
+  var now=new Date();
+  document.getElementById("d").textContent=now.getFullYear()+"-"+p(now.getMonth()+1)+"-"+p(now.getDate());
+  var cands=[];
+  for(var i=0;i<5;i++){cands.push(ymd(new Date(now.getTime()-i*86400000)));}
+  function fail(){
+    document.getElementById("m").textContent="没找到最近几天的岗位清单，可能网络卡住了，刷新重试一下。";
+    document.getElementById("alt").style.display="block";
+  }
+  /* 每天的文件名不同：gcore 这类 CDN 不吃 purge、缓存 12h，换个新路径才会回到源站拿当天新版。
+     HEAD 带随机参数，避免「早上一看还没发布」的 404 被 CDN 记住；确认存在再跳转（不带参数，命中缓存）。 */
+  function tryNext(i){
+    if(i>=cands.length){fail();return;}
+    var name="d/"+cands[i]+".xhtml";
+    fetch(name+"?probe="+Date.now(),{method:"HEAD",cache:"no-store"}).then(function(r){
+      if(r.ok){location.replace(name);}
+      else{tryNext(i+1);}
+    }).catch(function(){tryNext(i+1);});
+  }
+  tryNext(0);
+})();
+//]]>
+</script>
+</body>
+</html>
